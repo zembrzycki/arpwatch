@@ -1,0 +1,11 @@
+services:
+  arpwatch:
+    build: .
+    container_name: arpwatch
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      # Persistent data - JSON flat file, generated HTML, vendor list
+      - ./data:/data
+    environment:
+      - POLL_INTERVAL=300
