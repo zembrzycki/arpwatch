@@ -6,3 +6,7 @@ data/*.bak
 # Never commit credentials
 id_rsa
 *.pem
+
+# Python bytecode
+__pycache__/
+*.pyc
