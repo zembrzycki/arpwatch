@@ -5,6 +5,14 @@ table over SNMP v2c, resolves hostnames via reverse DNS, keeps a MAC-keyed flat
 file of every device ever seen, sends a syslog alert for each new device, and
 serves a dark-themed HTML page.
 
+## Screenshot
+
+![ARP Watch Network Scanner](docs/screenshot.png)
+
+*Rendered with the real page generator using sample data. Grey rows have no
+hostname, red rows were first seen today, and italic rows at the bottom are
+known devices that are no longer in the ARP table.*
+
 ## Behavior
 - MAC address is the primary key; records are never deleted.
 - IP is cleared on records not present in the current ARP table.
